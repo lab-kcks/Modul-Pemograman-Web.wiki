@@ -132,7 +132,7 @@ export default {
 </script>
 
 ```
-_Computed property_ secara otomatis melacak ketergantungan reaktifnya. Pada contoh, dapat dilihat jika **fullName** bergantung pada **firstaName** dan **lastName**, sehingga akan memperbaruhi setiap ikatan _(binding)_ yang bergantung pada **fullName** ketika **firstaName** dan **lastName** berubah.
+_Computed property_ secara otomatis melacak ketergantungan reaktifnya. Pada contoh, dapat dilihat jika **fullName** bergantung pada **firstaName** dan **lastName**, sehingga akan memperbaruhi setiap ikatan _(binding)_ yang bergantung pada **fullName** ketika **firstName** dan **lastName** berubah.
 
 # Methods
 Methods adalah fungsi diasosiasikan dengan setiap instance Vue dan dibuat dengan properti `methods`.
