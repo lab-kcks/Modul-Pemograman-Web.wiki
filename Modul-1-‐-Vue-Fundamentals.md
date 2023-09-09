@@ -209,8 +209,8 @@ export default {
 }
 </style>
 ```
-
-# Ref
+# Declaring Reactive State
+## Ref
 Meskipun model rendering deklaratif Vue mengabstraksikan sebagian besar operasi DOM langsung, tetapi masih ada kasus di mana diperlukan mengakses langsung ke elemen DOM yang mendasarinya maka diperlukan `ref`.
 
 Ref pada Vue adalah atribut khusus yang digunakan untuk mendeklarasikan state ke elemen DOM atau komponen lainnya dalam template Vue. `ref()` mengambil argumen dan mengembalikannya  dalam objek ref dengan properti .`value`.
@@ -230,7 +230,7 @@ Ref juga dapat untuk mengakses instance dari komponen yang dideklarasikan di dal
 
 Ref dapat mengakses elemen DOM secara langsung, misalnya untuk memanipulasi nilai input atau mengambil ukuran elemen. Ref hanya dapat menampung tipe data primitif seperti integer dan string.
 
-# Reactive
+#$ Reactive
 
 Reactive dalam Vue adalah fitur yang memungkinkan data di dalam aplikasi Vue menjadi reaktif atau responsif terhadap perubahan. Objek `reactive` dapat digunakan untuk melacak perubahan pada objek atau array dan memperbarui properti objek atau array.  Reactive hanya dapat menampung tipe data object.
 ```html
