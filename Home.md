@@ -1,1 +1,2 @@
- 
+ # Modul Pemograman Web
+Modul ini bertujuan sebagai penunjang kegiatan sesi lab dan praktikum yang disusun oleh tim asisten mata kuliah Pemograman Web 2023 - Departemen Teknologi Informasi ITS.
