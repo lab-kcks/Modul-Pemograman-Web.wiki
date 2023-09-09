@@ -230,7 +230,7 @@ Ref juga dapat untuk mengakses instance dari komponen yang dideklarasikan di dal
 
 Ref dapat mengakses elemen DOM secara langsung, misalnya untuk memanipulasi nilai input atau mengambil ukuran elemen. Ref hanya dapat menampung tipe data primitif seperti integer dan string.
 
-#$ Reactive
+## Reactive
 
 Reactive dalam Vue adalah fitur yang memungkinkan data di dalam aplikasi Vue menjadi reaktif atau responsif terhadap perubahan. Objek `reactive` dapat digunakan untuk melacak perubahan pada objek atau array dan memperbarui properti objek atau array.  Reactive hanya dapat menampung tipe data object.
 ```html
