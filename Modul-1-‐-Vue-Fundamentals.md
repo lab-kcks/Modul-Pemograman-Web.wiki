@@ -1,4 +1,4 @@
-## Attribute Binding
+# Attribute Binding
 Untuk membuat ikatan antara antara atribut HTML dan nilai dari Vue App, maka digunakan Vue directive yang disebut `v-bind`.`v-bind` digunakan untuk mengikat atribut secara dinamis ke expression. Penggunaan `v-bind` dalam vue sangatlah umum, sehingga ada cara pintas (_shorthand_) yaitu dengan hanya menggunakan titik dua (:)
 
 Contohnya, atributnya adalah `src` dan ekspressionnya adalah apa pun yang ada dalam tanda kutip atribut tersebut: `"image"`.
@@ -11,9 +11,9 @@ data() {
 <img :src="image">
 ```
 
-## Conditional Rendering
+# Conditional Rendering
 
-### The v-if directive
+## The v-if directive
 Directive `v-if` digunakan untuk menrender berdasarkan suatu kondisi. `v-if` dapat digabungkan dengan  kembarannya `v-else` untuk menampilkan elemen lain sebagai _fallback_ jika kondisi pertama ternyata salah.
 
 ```html
@@ -23,14 +23,14 @@ Directive `v-if` digunakan untuk menrender berdasarkan suatu kondisi. `v-if` dap
 <h1 v-else>Oh no 😢</h1>
 ```
 
-### Show and Hide
+## Show and Hide
 `v-show` digunakan untuk mengubah visibilitas elemen artinya `v-show` akan selalu dirender dan tetap berada di dalam DOM, bukan untuk menambah dan menghapus elemen dari DOM secara keseluruhan, seperti yang dilakukan oleh `v-if`.
 ```html
 <p v-show="isVisible">Visible text</p>
 ```
 `v-show` adalah pilihan yang lebih baik dari segi kinerja jika anda memiliki elemen yang sering berubah visibilitasnya.
 
-## List Rendering
+# List Rendering
 `v-for` digunakan untuk membuat daftar berdasarkan array.
 
 ```html
@@ -53,10 +53,10 @@ Pada `v-for` expression, terdapat list: `item in items`. `items` merujuk pada ar
 
 `:key` digunakan untuk mengikat `id` objek ke atribut `key` sehingga setiap elemen memiliki tanda pengenal unik. setiap objek dari array memiliki `id` dan `message`.
 
-## Event Handling
+# Event Handling
 Dengan menggunakan `v-on`, yang biasanya disingkat menjadi simbol @ untuk listen DOM events dan menjalankan beberapa javascript saat di-trigger. Penggunaannya biasanya `v-on:click="functionName"` atau `@click="functionName"`.
 
-### Inline handlers
+## Inline handlers
 Inline JavaScript yang akan dieksekusi saat event di-trigger, biasanya digunakan di case simple, seperti :
 ```html
 const count = ref(0)
@@ -65,7 +65,7 @@ const count = ref(0)
 <p>Count is: {{ count }}</p>
 ```
 
-### Method handlers
+## Method handlers
 Biasanya logika pada suatu event handler panjang atau komplex, sehingga tidak dapat dilakukan dengan inline handler. Itulah mengapa `v-on` juga dapat menerima nama atau jalur metode komponen yang ingin dipanggil. Contoh :
 ```html
 const greeting = ref('greetings!')
@@ -75,7 +75,7 @@ function greet(event) {
 <button @click="greet">Greet</button>
 ```
 
-## Input Bindings
+# Input Bindings
 Input bindings dalam Vue adalah cara untuk membuat data binding dua arah pada elemen form input, textarea, dan select. Cara ini dapat dilakukan dengan menggunakan directive `v-model`.
 
 Directive `v-model` secara otomatis mengikat nilai input ke variabel data Vue dan mengubah nilai variabel data saat input diubah.
@@ -95,7 +95,7 @@ const message = ref('')
 </template>
 ```
 
-## Computed Properties
+# Computed Properties
 Computed properties adalah properti yang dapat diikat ke template seperti properti data, namun memiliki logika seperti metode. Kita menggunakannya untuk menyusun data dari sumber yang ada.
 
 Manfaat  :
@@ -134,7 +134,7 @@ export default {
 ```
 _Computed property_ secara otomatis melacak ketergantungan reaktifnya. Pada contoh, dapat dilihat jika **fullName** bergantung pada **firstaName** dan **lastName**, sehingga akan memperbaruhi setiap ikatan _(binding)_ yang bergantung pada **fullName** ketika **firstaName** dan **lastName** berubah.
 
-## Methods
+# Methods
 Methods adalah fungsi diasosiasikan dengan setiap instance Vue dan dibuat dengan properti `methods`.
 
 `methods` digunakan untuk melakukan tindakan tertentu ketika pengguna berinteraksi dengan elemen, seperti mengklik sebuah tombol, atau memasukkan data dalam teks input. `methods` berguna ketika melakukan beberapa tindakan dengan directive `v-on` pada sebuah elemen.
@@ -159,7 +159,7 @@ export default {
 };
 </script>
 ```
-## Class Binding
+# Class Binding
 Dalam Vue, seringkali dibutuhkan untuk mengubah _class_ dan _inline style_. Vue menyediakan fitur khusus saat v-bind digunakan dengan atribut _class_ dan _style_.
 
 Selain menggunakan string, ekspresi dalam v-bind juga dapat menghasilkan objek atau array. Hal ini mempermudah pengaturan _class_ dan _style_ elemen HTML secara dinamis.
@@ -210,7 +210,7 @@ export default {
 </style>
 ```
 
-## Ref
+# Ref
 Meskipun model rendering deklaratif Vue mengabstraksikan sebagian besar operasi DOM langsung, tetapi masih ada kasus di mana diperlukan mengakses langsung ke elemen DOM yang mendasarinya maka diperlukan `ref`.
 
 Ref pada Vue adalah atribut khusus yang digunakan untuk mendeklarasikan state ke elemen DOM atau komponen lainnya dalam template Vue. `ref()` mengambil argumen dan mengembalikannya  dalam objek ref dengan properti .`value`.
@@ -230,7 +230,7 @@ Ref juga dapat untuk mengakses instance dari komponen yang dideklarasikan di dal
 
 Ref dapat mengakses elemen DOM secara langsung, misalnya untuk memanipulasi nilai input atau mengambil ukuran elemen. Ref hanya dapat menampung tipe data primitif seperti integer dan string.
 
-## Reactive
+# Reactive
 
 Reactive dalam Vue adalah fitur yang memungkinkan data di dalam aplikasi Vue menjadi reaktif atau responsif terhadap perubahan. Objek `reactive` dapat digunakan untuk melacak perubahan pada objek atau array dan memperbarui properti objek atau array.  Reactive hanya dapat menampung tipe data object.
 ```html
