@@ -34,18 +34,23 @@ Directive `v-if` digunakan untuk menrender berdasarkan suatu kondisi. `v-if` dap
 `v-for` digunakan untuk membuat daftar berdasarkan array.
 
 ```html
-<script setup>
-import { ref } from 'vue'
+<script>
+export default {
+  data() {
+    return {
+      items : [
+        { id: 1, message: 'Foo' },
+        { id: 2, message: 'Bar' },     
+      ]
+    }
+  }
+}
 
-const items = ref([
-    { id: 1, message: 'Foo' },
-    { id: 2, message: 'Bar' },
-])
 </script>
 
 <template>
-    <li v-for="item in items" :key="[item.id](http://item.id/)">
-    {{ item.message }}
+    <li v-for="item in items" :key="item.id">
+    {{ item.message}}
     </li>
 </template>
 ```
@@ -219,7 +224,7 @@ Ref juga dapat untuk mengakses instance dari komponen yang dideklarasikan di dal
 
 ```html
 <script setup>
-  import { ref, reactive } from 'vue'
+  import { ref } from 'vue'
   const testing = ref ("");
 </script>
 <template>
