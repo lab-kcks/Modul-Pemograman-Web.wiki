@@ -51,7 +51,7 @@ export default {
     }
   },
 
-  // Methods adalah fungsi yang mengubah status dan _trigger updates_
+  // Methods adalah fungsi yang mengubah status dan trigger updates
   // They can be bound as event handlers in templates.
   methods: {
     increment() {
@@ -82,7 +82,7 @@ import { ref, onMounted } from 'vue'
 // reactive state
 const count = ref(0)
 
-// Fungsi yang mengubah status dan _trigger updates_
+// Fungsi yang mengubah status dan trigger updates
 function increment() {
   count.value++
 }
