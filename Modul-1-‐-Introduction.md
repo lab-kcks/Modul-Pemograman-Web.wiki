@@ -43,15 +43,15 @@ Dengan Options API, logika komponen dapat didefinisikan menggunakan _object of o
 ```html
 <script>
 export default {
-  // Properties returned from data() become reactive state
-  // and will be exposed on `this`.
+  // Properties returned dari data() menjadi reactive state
+  // dan akan ditampilkan dengan `this`.
   data() {
     return {
       count: 0
     }
   },
 
-  // Methods are functions that mutate state and trigger updates.
+  // Methods adalah fungsi yang mengubah status dan _trigger updates_
   // They can be bound as event handlers in templates.
   methods: {
     increment() {
@@ -59,8 +59,8 @@ export default {
     }
   },
 
-  // Lifecycle hooks are called at different stages
-  // of a component's lifecycle.
+  // Lifecycle hooks dipanggil pada tahap yang berbeda
+  // dari component's lifecycle.
   // This function will be called when the component is mounted.
   mounted() {
     console.log(`The initial count is ${this.count}.`)
@@ -82,7 +82,7 @@ import { ref, onMounted } from 'vue'
 // reactive state
 const count = ref(0)
 
-// functions that mutate state and trigger updates
+// Fungsi yang mengubah status dan _trigger updates_
 function increment() {
   count.value++
 }
