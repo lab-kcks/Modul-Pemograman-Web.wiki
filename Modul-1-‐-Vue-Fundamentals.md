@@ -3,13 +3,83 @@ Untuk membuat ikatan antara antara atribut HTML dan nilai dari Vue App, maka dig
 
 Contohnya, atributnya adalah `src` dan ekspressionnya adalah apa pun yang ada dalam tanda kutip atribut tersebut: `"image"`.
 ```html
-data() {
-    return {
-        image: './assets/images/socks_green.jpg'
-    }
+<script>
+export default {
+  data() {
+      return {
+          image: './assets/images/socks_green.jpg'
+     }
+  }
 }
+</script>
 <img :src="image">
 ```
+
+# Reactivity Fundamentals
+## Declaring Reactive State
+Dengan _Options API_, kita menggunakan opsi `data()` untuk mendeklarasikan status reaktif dari sebuah komponen. Nilai opsi harus berupa fungsi yang mengembalikan sebuah object. Vue akan memanggil fungsi tersebut saat membuat instance komponen baru. Semua properti dari objek ini bisa digunakan pada lifecycle hook dan method dengan `this`. Contoh :
+```html
+export default {
+  data() {
+    return {
+      count: 0
+    }
+  },
+  mounted() {
+    console.log(this.count)
+    this.count += 1  // data juga bisa dimutasi
+  }
+```
+Properti instance ini hanya ditambahkan ketika instance pertama kali dibuat, jadi perlu dipastikan bahwa semua properti ada dalam objek yang dikembalikan oleh fungsi `data`. Mungkin juga untuk menambahkan properti baru langsung ke `this` tanpa harus mencantumkannya kedalam `data`, tetapi properti yang ditambahkan dengan cara ini tidak dapat memicu pembaruan reaktif.
+
+## Declaring Methods
+Untuk menambahkan metode ke dalam sebuah instance komponen, kita menggunakan opsi `methods`. Ini harus berupa object yang berisi metode-metode yang diinginkan. Vue secara otomatis mengikat nilai `this` untuk metode-metode ini agar sellau merujuk pada instance komponen. 
+Ini memastikan bahwa metode tersebut tetap memiliki nilai `this` yang benar jika digunakan sebagai _event listener_ atau fungsi _callback_. *Sebaiknya hindari penggunaan _arrow function_ saat mendefinisikan metode, karena itu akan mencegah vue mengikat nilai `this` dengan benar.* Contoh, jika ingin menambahkan metode increment
+```html
+export default {
+  data() {
+    return {
+      count: 0
+    }
+  },
+  methods: {
+    increment() {
+      this.count++
+    }
+  },
+  mounted() {
+    // Metode dapat dipanggil dalam hook siklus hidup atau metode lainnya 
+    this.increment()
+  }
+```
+Metode-metode ini dapat diakses dari dalam template komponen. Dalam template, mereka biasanya digunnakan sebagai _event listeners_. Misalnya, dalam tombol `<button>`, kita memanggil metode `increment` saat tombol tersebut diklik :
+```html
+<template>
+  <button @click="increment">{{ count }}</button>
+</template>
+```
+
+# Class Binding
+Dalam Vue, seringkali dibutuhkan untuk mengubah _class_ dan _inline style_. Vue menyediakan fitur khusus saat v-bind digunakan dengan atribut _class_ dan _style_. Selain menggunakan string, ekspresi dalam v-bind juga dapat menghasilkan objek atau array. Hal ini mempermudah pengaturan _class_ dan _style_ elemen HTML secara dinamis.
+
+Contoh penggunaannya yaitu dengan memberikan suatu object ke `:class` (kependekan dari `v-bind:class`) :
+```html
+<script>
+export default {
+  data() {
+    return {
+      isError: true,
+    };
+  },
+};
+</script>
+<div :class="{ text-danger: isError }">Error</div>
+```
+Class `text-danger` ditentukan oleh nilai boolean dari properti data `isError`. Apabila `hasError` bernilai `true`, maka akan merender :
+```html
+<div :class="text-danger">Error</div>
+```
+
 
 # Conditional Rendering
 
@@ -163,92 +233,4 @@ export default {
   },
 };
 </script>
-```
-# Class Binding
-Dalam Vue, seringkali dibutuhkan untuk mengubah _class_ dan _inline style_. Vue menyediakan fitur khusus saat v-bind digunakan dengan atribut _class_ dan _style_.
-
-Selain menggunakan string, ekspresi dalam v-bind juga dapat menghasilkan objek atau array. Hal ini mempermudah pengaturan _class_ dan _style_ elemen HTML secara dinamis.
-
-Contoh penggunaannya yaitu dengan memberikan suatu object ke `:class` (kependekan dari `v-bind:class`) :
-```html
-const hasError = ref(false);
-<div :class="{ text-danger: isError }">Error</div>
-
-```
-
-Class `text-danger` ditentukan oleh nilai boolean dari properti data `isError`. Apabila `hasError` bernilai `true`, maka akan merender :
-```html
-<div :class="text-danger">Error</div>
-```
-
-```html
-<template>
-  <div>
-    <button :class="{ 'bg-green': isActive, 'bg-red': !isActive }">Tombol</button>
-    <button @click="toggleIsActive">Toggle</button>
-  </div>
-</template>
-
-<script>
-export default {
-  data() {
-    return {
-      isActive: false,
-    };
-  },
-  methods: {
-    toggleIsActive() {
-      this.isActive = !this.isActive;
-    },
-  },
-};
-</script>
-
-<style>
-
-.bg-green {
-  background-color: green;
-}
-.bg-red {
-  background-color: red;
-}
-</style>
-```
-# Declaring Reactive State
-## Ref
-Meskipun model rendering deklaratif Vue mengabstraksikan sebagian besar operasi DOM langsung, tetapi masih ada kasus di mana diperlukan mengakses langsung ke elemen DOM yang mendasarinya maka diperlukan `ref`.
-
-Ref pada Vue adalah atribut khusus yang digunakan untuk mendeklarasikan state ke elemen DOM atau komponen lainnya dalam template Vue. `ref()` mengambil argumen dan mengembalikannya  dalam objek ref dengan properti .`value`.
-
-Ref juga dapat untuk mengakses instance dari komponen yang dideklarasikan di dalam templatlemen DOM atau komponen lainnya dalam template Vue.
-
-```html
-<script setup>
-  import { ref } from 'vue'
-  const testing = ref ("");
-</script>
-<template>
-  <input type="text" v-model="testing"/>
-  <p>{{testing}}</p>
-</template>
-```
-
-Ref dapat mengakses elemen DOM secara langsung, misalnya untuk memanipulasi nilai input atau mengambil ukuran elemen. Ref hanya dapat menampung tipe data primitif seperti integer dan string.
-
-## Reactive
-
-Reactive dalam Vue adalah fitur yang memungkinkan data di dalam aplikasi Vue menjadi reaktif atau responsif terhadap perubahan. Objek `reactive` dapat digunakan untuk melacak perubahan pada objek atau array dan memperbarui properti objek atau array.  Reactive hanya dapat menampung tipe data object.
-```html
-<script setup>
-import { ref, reactive } from 'vue'
-  const testing = ref ("cekk");
-  const test = reactive ({
-    testing : "",
-  })
-</script>
-
-<template>
-  <input type="text" v-model="test.testing"/>
-  <p>{{test.testing}}</p>
-</template>
 ```
