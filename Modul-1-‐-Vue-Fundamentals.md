@@ -5,11 +5,11 @@ Contohnya, atributnya adalah `src` dan ekspressionnya adalah apa pun yang ada da
 ```html
 <script>
 export default {
-  data() {
-      return {
-          image: './assets/images/socks_green.jpg'
-     }
-  }
+ data() {
+   return {
+     image: './assets/images/socks_green.jpg'
+   }
+ }
 }
 </script>
 <img :src="image">
@@ -17,8 +17,9 @@ export default {
 
 # Reactivity Fundamentals
 ## Declaring Reactive State
-Dengan _Options API_, kita menggunakan opsi `data()` untuk mendeklarasikan status reaktif dari sebuah komponen. Nilai opsi harus berupa fungsi yang mengembalikan sebuah object. Vue akan memanggil fungsi tersebut saat membuat instance komponen baru. Semua properti dari objek ini bisa digunakan pada lifecycle hook dan method dengan `this`. Contoh :
+Dengan _Options API_, kita menggunakan opsi `data()` untuk mendeklarasikan status reaktif dari sebuah komponen. Nilai opsi harus berupa fungsi yang mengembalikan sebuah _object_. Vue akan memanggil fungsi tersebut saat membuat _instance_ komponen baru. Semua properti dari objek ini bisa digunakan pada _lifecycle hook_ dan _method_ dengan `this`. Contoh :
 ```html
+<script>
 export default {
   data() {
     return {
@@ -29,13 +30,15 @@ export default {
     console.log(this.count)
     this.count += 1  // data juga bisa dimutasi
   }
+</script>
 ```
-Properti instance ini hanya ditambahkan ketika instance pertama kali dibuat, jadi perlu dipastikan bahwa semua properti ada dalam objek yang dikembalikan oleh fungsi `data`. Mungkin juga untuk menambahkan properti baru langsung ke `this` tanpa harus mencantumkannya kedalam `data`, tetapi properti yang ditambahkan dengan cara ini tidak dapat memicu pembaruan reaktif.
+Properti _instance_ ini hanya ditambahkan ketika _instance_ pertama kali dibuat, jadi perlu dipastikan bahwa semua properti ada dalam objek yang dikembalikan oleh fungsi `data`. Mungkin juga untuk menambahkan properti baru langsung ke `this` tanpa harus mencantumkannya kedalam `data`, tetapi properti yang ditambahkan dengan cara ini tidak dapat memicu pembaruan reaktif.
 
 ## Declaring Methods
 Untuk menambahkan metode ke dalam sebuah instance komponen, kita menggunakan opsi `methods`. Ini harus berupa object yang berisi metode-metode yang diinginkan. Vue secara otomatis mengikat nilai `this` untuk metode-metode ini agar sellau merujuk pada instance komponen. 
-Ini memastikan bahwa metode tersebut tetap memiliki nilai `this` yang benar jika digunakan sebagai _event listener_ atau fungsi _callback_. *Sebaiknya hindari penggunaan _arrow function_ saat mendefinisikan metode, karena itu akan mencegah vue mengikat nilai `this` dengan benar.* Contoh, jika ingin menambahkan metode increment
+Ini memastikan bahwa metode tersebut tetap memiliki nilai `this` yang benar jika digunakan sebagai _event listener_ atau fungsi _callback_. **Sebaiknya hindari penggunaan _arrow function_ saat mendefinisikan metode, karena itu akan mencegah vue mengikat nilai `this` dengan benar.** Contoh, jika ingin menambahkan metode increment :
 ```html
+<script>
 export default {
   data() {
     return {
@@ -51,6 +54,7 @@ export default {
     // Metode dapat dipanggil dalam hook siklus hidup atau metode lainnya 
     this.increment()
   }
+</script>
 ```
 Metode-metode ini dapat diakses dari dalam template komponen. Dalam template, mereka biasanya digunnakan sebagai _event listeners_. Misalnya, dalam tombol `<button>`, kita memanggil metode `increment` saat tombol tersebut diklik :
 ```html
@@ -115,9 +119,7 @@ export default {
     }
   }
 }
-
 </script>
-
 <template>
     <li v-for="item in items" :key="item.id">
     {{ item.message}}
@@ -134,20 +136,41 @@ Dengan menggunakan `v-on`, yang biasanya disingkat menjadi simbol @ untuk listen
 ## Inline handlers
 Inline JavaScript yang akan dieksekusi saat event di-trigger, biasanya digunakan di case simple, seperti :
 ```html
-const count = ref(0)
-
-<button @click="count++">Add 1</button>
-<p>Count is: {{ count }}</p>
+<script>
+export default {
+  data() {
+    return {
+      count: 0
+    }
+  }
+}
+</script>
+<template>
+  <button @click="count++">Add 1</button>
+  <p>Count is: {{ count }}</p>
+</template>
 ```
 
 ## Method handlers
 Biasanya logika pada suatu event handler panjang atau komplex, sehingga tidak dapat dilakukan dengan inline handler. Itulah mengapa `v-on` juga dapat menerima nama atau jalur metode komponen yang ingin dipanggil. Contoh :
 ```html
-const greeting = ref('greetings!')
-function greet(event) {
-  alert(`${greeting.value}`)
+<script>
+export default {
+  data() {
+    return {
+      name: 'vue jaya'
+    }
+  },
+  methods: {
+    greet() {
+      alert(`Hello ${this.name}!`)
+    }
+  }
 }
-<button @click="greet">Greet</button>
+</script>
+<template>
+  <button @click="greet">Greet</button>
+</template>
 ```
 
 # Input Bindings
@@ -158,15 +181,19 @@ Directive `v-model` secara otomatis mengikat nilai input ke variabel data Vue da
 Dengan demikian, ketika pengguna memasukkan nilai pada input, nilai variabel data Vue akan berubah secara otomatis dan sebaliknya.
 
 ```html
-<script setup>
-import { ref } from 'vue'
-
-const message = ref('')
+<script>
+export default {
+  data() {
+    return {
+      message: ''
+    }
+  }
+}
 </script>
 
 <template>
   <p>Message is: {{ message }}</p>
-<input v-model="message" placeholder="edit me" />
+  <input v-model="message" placeholder="edit me" />
 </template>
 ```
 
@@ -189,7 +216,6 @@ Manfaat  :
     <input id="lastName" type="text" v-model="lastName">
   </p>
 </template>
-
 <script>
 export default {
   data() {
