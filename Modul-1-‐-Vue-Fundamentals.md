@@ -235,28 +235,7 @@ export default {
 ```
 _Computed property_ secara otomatis melacak ketergantungan reaktifnya. Pada contoh, dapat dilihat jika **fullName** bergantung pada **firstaName** dan **lastName**, sehingga akan memperbaruhi setiap ikatan _(binding)_ yang bergantung pada **fullName** ketika **firstName** dan **lastName** berubah.
 
-# Methods
-Methods adalah fungsi diasosiasikan dengan setiap instance Vue dan dibuat dengan properti `methods`.
+# Lifecycle Hooks
+Ketika Vue instance diinisiasi pertama kali, pada saat yang sama Vue juga menyediakan beberapa function yang di eksekusi step-by-step mulai dari sebelum dan sesudah observasi data, sebelum dan sesudah template di-render, juga sebelum dan sesudah instance di-mounting ke dalam DOM (Data Object Modeling). Pada saat proses tersebut, Vue juga menjalankan fungsi yang disebut lifecycle hook, yang memberikan kesempatan kepada pengguna untuk menambahkan kode mereka sendiri pada tahap tertentu.
 
-`methods` digunakan untuk melakukan tindakan tertentu ketika pengguna berinteraksi dengan elemen, seperti mengklik sebuah tombol, atau memasukkan data dalam teks input. `methods` berguna ketika melakukan beberapa tindakan dengan directive `v-on` pada sebuah elemen.
-
-```html
-<template>
-  <div>Num: {{ num }}</div>
-  <button @click="addOne">Add 1</button>
-</template>
-<script>
-export default {
-  data() {
-    return {
-      num: 0,
-    };
-  },
-  methods: {
-    addOne() {
-      this.num++;
-    },
-  },
-};
-</script>
-```
+## Registering Lifecycle Hooks
