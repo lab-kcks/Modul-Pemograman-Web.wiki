@@ -255,3 +255,33 @@ Terdapat hook lain yang dapat dipanggil di berbagai tahap _instance's lifecycle_
 Di bawah ini adalah diagaram _instance lifecycle_ . 
 
 ![image](https://github.com/lab-kcks/Modul-Pemograman-Web/assets/100351038/5b2c32d2-94e2-4b25-a5e6-b549f0c7d8ec)
+
+# Refs
+Ketika menggunakan vue untuk merender tampilan secara deklaratif, mungkin diperlukan untuk mengakses elemen DOM secara langsung dalam beberapa kasus. Untuk ini, kita dapat menggunakan atribut khsusus bernama `ref`.
+
+`ref` adalah atribut khusus, ini memungkinkan kita untuk mendapatkan referensi langsung ke elemen DOM tertentu atau instance komponen turunan setelah elemen tersebut di-_mounted_. Berikut contoh ref :
+```html
+<input ref="input">
+```
+`ref` dapat diakses melalui `this.$refs`. Dapat diingat kalau ref hanya dapat diakses setelah komponen di-_mounted_.
+
+## v-for refs
+Ketika `ref` digunakan didalam `v-for`, nilai ref yang dihasilkan akan berupa array yang berisi elemen terkait. Contoh :
+```html
+<script>
+export default {
+  data() {
+    return {
+      list: [1, 2, 3]
+    }
+  }
+}
+</script>
+<template>
+  <ul>
+    <li v-for="item in list" ref="items">
+      {{ item }}
+    </li>
+  </ul>
+</template>
+```
