@@ -239,3 +239,19 @@ _Computed property_ secara otomatis melacak ketergantungan reaktifnya. Pada cont
 Ketika Vue instance diinisiasi pertama kali, pada saat yang sama Vue juga menyediakan beberapa function yang di eksekusi step-by-step mulai dari sebelum dan sesudah observasi data, sebelum dan sesudah template di-render, juga sebelum dan sesudah instance di-mounting ke dalam DOM (Data Object Modeling). Pada saat proses tersebut, Vue juga menjalankan fungsi yang disebut lifecycle hook, yang memberikan kesempatan kepada pengguna untuk menambahkan kode mereka sendiri pada tahap tertentu.
 
 ## Registering Lifecycle Hooks
+Sebagai contoh, `onMounted` dapat digunakan untuk menjalankan kode setekah komponen telah menyelesaikan rendering awal dan membuat node DOM :
+```html
+<script setup>
+import { onMounted } from 'vue'
+
+onMounted(() => {
+  console.log(`the component is now mounted.`)
+})
+</script>
+```
+Terdapat hook lain yang dapat dipanggil di berbagai tahap _instance's lifecycle_ , yang paling digunakan adalah `onMounted`, `onUpdated`, dan `Unmounted`.
+
+## Lifecycle Diagram
+Di bawah ini adalah diagaram _instance lifecycle_ . 
+
+![image](https://github.com/lab-kcks/Modul-Pemograman-Web/assets/100351038/5b2c32d2-94e2-4b25-a5e6-b549f0c7d8ec)
