@@ -1,6 +1,8 @@
 # Introduction
 
-Vue merupakan framework javascript untuk membangun user interfaces yang mencakup sebagian besar fitur umum yang dibutuhkan dalam frontend development. Ini dibangun diatas HTML, CSS, Javascript standar dan menyediakan model pemrograman deklaratif dan berbasis komponen _(component-based)_ yang dapat membantu kita mengembangkan user interface secara efisien. Vue dirancang agar fleksibel dan dapat diadopsi secara bertahap.
+Vue merupakan framework javascript untuk membangun user interfaces yang mencakup sebagian besar fitur umum yang dibutuhkan dalam frontend development. 
+
+Ini dibangun diatas HTML, CSS, Javascript standar dan menyediakan model pemrograman deklaratif dan berbasis komponen _(component-based)_ yang dapat membantu kita mengembangkan user interface secara efisien. Vue dirancang agar fleksibel dan dapat diadopsi secara bertahap.
 
 Berikut merupakan 2 fitur inti pada vue :
 - Perenderan Deklaratif
@@ -74,7 +76,9 @@ export default {
 ```
 
 ## Composition API
-Compostions API mendefinisikan ogika komponen menggunakan fungsi API yang diimpor. Dalam SFC, Composition PI biasanya menggunakan `<script setup>`. Atribut _setup_ adalah petunjuk yang membuat Vue melakukan transformasi waktu kompilasi yang memunngkinkan penggunaan Composition API dengan lebih sedikit _boilerplate_  (kode yang diulang di banyak tempat dengan sedikit atau tanpa variasi). Contohnya, _imports_ dan fungsi yang dideklarasikan dalam `<script setup>` dapat langsung digunakan di dalam **template**.
+Compostions API mendefinisikan ogika komponen menggunakan fungsi API yang diimpor. Dalam SFC, Composition PI biasanya menggunakan `<script setup>`. Atribut _setup_ adalah petunjuk yang membuat Vue melakukan transformasi waktu kompilasi yang memunngkinkan penggunaan Composition API dengan lebih sedikit _boilerplate_  (kode yang diulang di banyak tempat dengan sedikit atau tanpa variasi). 
+
+Contohnya, _imports_ dan fungsi yang dideklarasikan dalam `<script setup>` dapat langsung digunakan di dalam **template**.
 ```html
 <script setup>
 import { ref, onMounted } from 'vue'
