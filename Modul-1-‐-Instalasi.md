@@ -56,6 +56,6 @@ Done.
 3. Lalu pindah pada folder project, dengan cli :
 ` cd <your-project-name>`
 4. Selanjutnya instal node package modules, dengan cli :
-` npm run dev `
+` npm install `
 5. Terakhir jalankan vue, dengan cli : 
 ` npm run dev `
