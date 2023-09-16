@@ -82,7 +82,7 @@ export default {
 ```
 Class `text-danger` ditentukan oleh nilai boolean dari properti data `isError`. Apabila `isError` bernilai `true`, maka akan merender :
 ```html
-<div :class="text-danger">Error</div>
+<div class="text-danger">Error</div>
 ```
 
 
