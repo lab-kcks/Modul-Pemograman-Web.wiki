@@ -80,7 +80,7 @@ export default {
 </script>
 <div :class="{ text-danger: isError }">Error</div>
 ```
-Class `text-danger` ditentukan oleh nilai boolean dari properti data `isError`. Apabila `hasError` bernilai `true`, maka akan merender :
+Class `text-danger` ditentukan oleh nilai boolean dari properti data `isError`. Apabila `isError` bernilai `true`, maka akan merender :
 ```html
 <div :class="text-danger">Error</div>
 ```
