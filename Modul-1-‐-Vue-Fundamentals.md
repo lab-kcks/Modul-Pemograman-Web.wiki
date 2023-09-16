@@ -17,7 +17,7 @@ export default {
 
 # Reactivity Fundamentals
 ## Declaring Reactive State
-Dengan _Options API_, kita menggunakan opsi `data()` untuk mendeklarasikan status reaktif dari sebuah komponen. Nilai opsi harus berupa fungsi yang mengembalikan sebuah _object_. Vue akan memanggil fungsi tersebut saat membuat _instance_ komponen baru. Semua properti dari objek ini bisa digunakan pada _lifecycle hook_ dan _method_ dengan `this`. Contoh :
+Dengan _Options API_, kita menggunakan opsi `data()` untuk mendeklarasikan state reaktif dari sebuah komponen. Nilai opsi harus berupa fungsi yang mengembalikan sebuah _object_. Vue akan memanggil fungsi tersebut saat membuat _instance_ komponen baru. Semua properti dari objek ini bisa digunakan pada _lifecycle hook_ dan _method_ dengan `this`. Contoh :
 ```html
 <script>
 export default {
