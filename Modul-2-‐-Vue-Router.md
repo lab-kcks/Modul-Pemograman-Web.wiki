@@ -234,6 +234,7 @@ Metode ini menggunakan _single integer_ sebagai parameter yang mengindikasikan s
 Contoh : 
 
 ` router.go(1) // satu langkah ke halaman selanjutnya`
+
 ` router.go(-1) // satu langkah ke halaman sebelumnya`
 
 ## Named Routes
