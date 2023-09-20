@@ -3,6 +3,6 @@ Modul 1 - Vue Fundamentals
 * [Introduction](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-1-%E2%80%90-Introduction)
 * [Vue Fundamentals](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-1-%E2%80%90-Vue-Fundamentals)
 
-Modul 2 - Vue Components dan Vue Router
+Modul 2 - Vue Essentials
 * [Vue Components](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-2-%E2%80%90-Vue-Components)
 * [Vue Router](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-2-%E2%80%90-Vue-Router)
