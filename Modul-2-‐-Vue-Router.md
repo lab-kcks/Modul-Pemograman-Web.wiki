@@ -232,8 +232,9 @@ Contoh :
 Metode ini menggunakan _single integer_ sebagai parameter yang mengindikasikan seberapa banyak _steps_ untuk ke halaman selanjutnya atau kembali ke halaman sebelumnya.
 
 Contoh : 
-` router.go(1)` // satu langkah ke halaman selanjutnya
-` router.go(-1)` // satu langkah ke halaman sebelumnya
+
+` router.go(1) // satu langkah ke halaman selanjutnya`
+` router.go(-1) // satu langkah ke halaman sebelumnya`
 
 ## Named Routes
 Named routes pada Vue adalah cara untuk memberi nama pada route yang telah didefinisikan. Dengan menggunakan named routes, kita dapat menghindari penggunaan URL yang terhardcode dan membuat pengkodean lebih aman dengan mencegah kesalahan pengetikan pada URL. 
