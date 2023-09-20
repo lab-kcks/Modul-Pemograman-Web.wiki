@@ -9,6 +9,6 @@ Modul ini bertujuan sebagai penunjang kegiatan sesi lab dan praktikum yang disus
 * Modul 2 - Vue Essentials
 	* Vue Components
 	* Vue Router
-       * State Management
+	* State Management
 
 
