@@ -127,7 +127,7 @@ Nested Route adalah fitur di Vue Router yang memungkinkan kita untuk menentukan 
 Dalam Vue Router, kita dapat menentukan _route_ yang bersarang di dalam rute lainnya dengan menggunakan properti `children` pada objek _route_. Nested Route dapat memiliki komponen atau template sendiri, dan mereka akan ditampilkan di dalam `RouterView` yang sesuai dengan _route_ yang sedang aktif.
 
 Contoh _structure of nested components_ :
-
+```
 /user/johnny/profile                     /user/johnny/posts
 +------------------+                  +-----------------+
 | User             |                  | User            |
@@ -136,7 +136,7 @@ Contoh _structure of nested components_ :
 | |              | |                  | |             | |
 | +--------------+ |                  | +-------------+ |
 +------------------+                  +-----------------+
-
+```
 Contoh implementasi Nested Route :
 
 Di bawah ini contoh dari `js` dari router, untuk membuat route menjadi _nested_ digunakan properti `children`.
