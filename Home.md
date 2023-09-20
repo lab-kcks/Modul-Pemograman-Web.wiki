@@ -6,7 +6,7 @@ Modul ini bertujuan sebagai penunjang kegiatan sesi lab dan praktikum yang disus
 	* Instalasi
 	* Introduction
 	* Vue Fundamentals
-# Modul 2 - Vue Components, dan Vue Router
+* Modul 2 - Vue Components, dan Vue Router
 	* Vue Components
 	* Vue Router
 
