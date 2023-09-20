@@ -1,4 +1,4 @@
-## State Management Introduction
+## What is State Management ?
 State management atau Manajemen state adalah konsep penting dalam pengembangan aplikasi web. Ini berfokus pada cara menyimpan, mengelola, dan berbagi data antara kommponen dalam suatu aplikasi.
 
 Secara teknis, setiap instance komponen Vue sudah "mengelola" state reaktifnya sendiri. Misalkan ambil contoh komponen simple counter :
