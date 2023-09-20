@@ -28,7 +28,7 @@ Ini adalah _self-contained_ unit dengan bagian-bagian berikut :
 - **Actions**, adalah tindakan atau perubahan yang dapat mengubah **state** dan mengupdate **view**
 
 Ini adalah representasi sederhana dari konsep "_one-way data flow_" (Aliran data satu arah).
-<gambar>
+![image](https://github.com/lab-kcks/Modul-Pemograman-Web/assets/100693456/3c8c5da3-ac02-430c-9854-64b097e6ecf5)
 
 ## Simple State Management with Reactivity
 Apabila kita memiliki bagian dari state yang harus digunakan bersama oleh beberapa instance, kita bisa menggunakan `reactive()` untuk membuat objek reaktif, lalu mengimpornya kedalam beberapa komponen :
