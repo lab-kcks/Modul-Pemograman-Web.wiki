@@ -82,32 +82,10 @@ Setelah sebuah prop data diregister, kita dapat _pass_ datanya sebagai _custom a
 ```	
 
 ## Dynamic Props
-Props juga bisa di-_assign dynamically_ dengan `v-bind` atau `:`, seperti :
+Props juga bisa di-_assign _ secara dinamis dengan `v-bind` atau `:`, yang artinya properti tersebut dapat berubah selama siklus hidup komponen.  Ini berguna ketika Anda ingin mengikat properti komponen dengan data yang dapat berubah seiring waktu, contoh :
 ```html
 <HeaderTitle :title="header.title">
 ```
-Hal ini berguna ketika ingin melakukan passing props ke component yang teriterasi (`v-for`) :
-```html
-<script>
-export default {
-  data() {
-    return {
-      headers: [
-        { id: 1, title: 'ini header' },
-        { id: 2, title: 'ini header lainnya' },
-      ]
-    }
-  }
-}
-</script>
-  // ...
-<HeaderTitle 
-  v-for="header in headers"
-  :key="header.id"
-  :title="header.title"
- />
-```
-
 
 ## One-Way Data Flow
 Semua props membentuk **one-way-down binding** dari parent ke child. Artinya komponen child tidak bisa melakukan mutasi pada props atau _parent's state_, karena ini akan membuat _data flow_ aplikasi menjadi sulit untuk dimengerti.
