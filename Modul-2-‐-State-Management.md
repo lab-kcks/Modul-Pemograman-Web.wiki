@@ -35,14 +35,13 @@ Ini adalah representasi sederhana dari konsep "_one-way data flow_" (Aliran data
 ## Simple State Management with Reactivity
 Apabila kita memiliki bagian dari state yang harus digunakan bersama oleh beberapa instance, kita bisa menggunakan `reactive()` untuk membuat objek reaktif, lalu mengimpornya kedalam beberapa komponen :
 
-```html
+```javascript
 <!-- store.js -->
-<script>
+
 import { reactive } from 'vue'
 export const store = reactive({
   count: 0
 })
-</script>
 ```
 ```html
 <!-- ComponentA.vue -->
