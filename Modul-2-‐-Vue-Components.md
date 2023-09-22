@@ -136,19 +136,6 @@ export default {
 }
 </script>
 ```
-`emits` option juga bisa dideklarasikan menggunakan **object syntax**, yang memungkinkan kita untuk melakukan validasi runtime pada _payload_ (data yang dikirimkan bersama dengan event) dari event-event tersebut :
-```html
-<script>
-export default {
-  emits: {
-    submit(payload) {
-      if (payload) return true
-      else return false
-    }
-  }
-}
-</script>
-```
 Meskipun bersifat opsional, sangat disarankan untuk mendefinisikan semua event yang di-`emit` untuk mendokumentasikan lebih baik bagaimana sebuah komponen bekerja
 
 ## Event Arguments
