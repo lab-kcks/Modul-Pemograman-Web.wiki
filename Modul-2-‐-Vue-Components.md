@@ -78,13 +78,13 @@ export default {
 ```
 Setelah sebuah prop data diregister, kita dapat _pass_ datanya sebagai _custom attribute_, seperti :
 ```html
-<HeaderTitle title="tutorial menjadi sepuh vue js"/>
+<HeaderTitle title="ini header"/>
 ```	
 
 ## Dynamic Props
 Props juga bisa di-_assign dynamically_ dengan `v-bind` atau `:`, seperti :
 ```html
-<HeaderTitle title="header.title">
+<HeaderTitle :title="header.title">
 ```
 Hal ini berguna ketika ingin melakukan passing props ke component yang teriterasi (`v-for`) :
 ```html
@@ -93,8 +93,8 @@ export default {
   data() {
     return {
       headers: [
-        { id: 1, title: 'tutorial menjadi sepuh vue js' },
-        { id: 2, title: 'menjadi sepuh vue js dalam semalam' },
+        { id: 1, title: 'ini header' },
+        { id: 2, title: 'ini header lainnya' },
       ]
     }
   }
