@@ -18,7 +18,7 @@ src/App.vue
         <RouterLink to="/">Home</RouterLink> // router link
         <RouterLink to="/product-list">Product List</RouterLink> //router link
     </nav>
-    <Beranda /> // router view
+    <RouterView /> // router view
 </template>
 ```
 src/router/index.js
