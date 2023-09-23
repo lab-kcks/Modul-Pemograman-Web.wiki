@@ -7,3 +7,4 @@ Modul 2 - Vue Essentials
 * [Vue Components](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-2-%E2%80%90-Vue-Components)
 * [Vue Router](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-2-%E2%80%90-Vue-Router)
 * [State Management](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-2-%E2%80%90-State-Management)
+* [Referensi](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Referensi)
