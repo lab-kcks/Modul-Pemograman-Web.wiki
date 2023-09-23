@@ -1,11 +1,11 @@
 # Vue Router
-## Basic Router
+# Basic Router
 Vue Router digunakan untuk mengelola rute atau navigasi dalam aplikasi web Vue.js. Pada _basic router_ terdapat dua dasar router yang digunakan yaitu _router link_ dan _router view_.
 
-### Router Link
+## Router Link
 Router Link adalah komponen yang digunakan untuk membuat tautan (link) antara halaman-halaman dalam aplikasi Anda yang terkait dengan rute-rute Vue. Ini menggantikan penggunaan `<a>` tag dan memastikan bahwa perpindahan antarhalaman dalam aplikasi Vue adalah perpindahan yang mulus tanpa perlu memuat ulang halaman.
 
-### Router View
+## Router View
 Router view adalah sebuah komponen di Vue.js yang digunakan untuk menampilkan komponen atau template yang sesuai dengan `route` saat ini. Router view merupakan komponen bawaan di Vue Router, yang merupakan plugin untuk Vue.js yang menyediakan kemampuan routing ke aplikasi. Router view dapat ditempatkan di mana saja dalam aplikasi untuk menyesuaikan dengan tata letak.
 
 Contoh :
@@ -59,7 +59,7 @@ src/views/ProductListView.vue
 </template>
 ```
 
-## Dynamic Route
+# Dynamic Route
 Dynamic route adalah fitur di Vue Router yang memungkinkan kita untuk membuat rute dinamis dengan parameter yang dapat diubah-ubah. Dengan menggunakan fitur ini, kita dapat membuat rute yang sama untuk beberapa komponen dengan parameter yang berbeda-beda. Contohnya, kita dapat membuat rute `/product/:id` yang akan menampilkan komponen `Product` dengan parameter id yang berbeda-beda.
 
 
@@ -99,7 +99,7 @@ src/views/ProductView
 ```
 Ketika sebuah rute cocok, nilai dari param tersebut akan diakses melalui this.$route.params dalam setiap komponen. Oleh karena itu, dapat ditampilkan ID produk dengan memperbarui tampilan ProductView yang ID nya diambil dari ProductListView.
 
-### Catch all / 404 Not found Route
+## Catch all / 404 Not found Route
 Catch all / 404 Not found Route pada Vue adalah sebuah route yang digunakan untuk menangani permintaan untuk halaman atau route yang tidak ada. Ketika pengguna mengakses halaman yang tidak ada, maka route catch all atau 404 not found akan dipicu, dan halaman 404 khusus atau komponen akan ditampilkan untuk menunjukkan bahwa konten yang diminta tidak dapat ditemukan. 
 
 src/router/index.js
@@ -121,7 +121,7 @@ src/views/NotFound.vue
   </div>
 </template>
 ```
-## Nested Route
+# Nested Route
 Nested Route adalah fitur di Vue Router yang memungkinkan kita untuk menentukan rute yang bersarang di dalam _route_ lainnya. Dengan menggunakan Nested Route, kita dapat membuat tata letak yang kompleks dengan komponen yang terkait secara hierarkis. 
 
 Dalam Vue Router, kita dapat menentukan _route_ yang bersarang di dalam rute lainnya dengan menggunakan properti `children` pada objek _route_. Nested Route dapat memiliki komponen atau template sendiri, dan mereka akan ditampilkan di dalam `RouterView` yang sesuai dengan _route_ yang sedang aktif.
@@ -213,8 +213,8 @@ src/components/ProductVariations
   </div>
 </template>
 ```
-## Programmatic Navigation
-### Navigate
+# Programmatic Navigation
+## Navigate
 Untuk melakukan navigasi menuju URL yang berbeda, maka digunakan `router-push`. Metode ini melakukan _push_  ke entri baru menuju _history stack_, sehingga ketika user melakukan klik  _button_ itu akan diarahkan kembali ke URL sebelumnya.  
 
 Ini adalah metode yang dipanggil secara internal ketika mengklik `<router-link>`, jadi ketika mengklik `<router-link :to="..">` itu sama dengan menggunakan `router.push(..)`.
@@ -237,7 +237,7 @@ Contoh :
 
 ` router.go(-1) // satu langkah ke halaman sebelumnya`
 
-## Named Routes
+# Named Routes
 Named routes pada Vue adalah cara untuk memberi nama pada route yang telah didefinisikan. Dengan menggunakan named routes, kita dapat menghindari penggunaan URL yang terhardcode dan membuat pengkodean lebih aman dengan mencegah kesalahan pengetikan pada URL. 
 
 src/router/index.js
@@ -261,7 +261,7 @@ src/App.vue
 </template>
 ```
 
-## Named Views 
+# Named Views 
 Named view pada Vue Router digunakan untuk menampilkan beberapa tampilan secara bersamaan, bukan dengan cara meletakkan satu tampilan di dalam tampilan lainnya (nesting). Misalnya, kita ingin membuat tata letak dengan tampilan sidebar dan tampilan utama yang berbeda, namun tetap ditampilkan dalam satu halaman. Dalam konteks ini, kita dapat menggunakan named view untuk mencapai tujuan tersebut.
 
 Sebuah _view_ dirender dengan menggunakan _component_, oleh karena itu beberapa _view_ memerlukan beberapa _component_ untuk rute yang sama. Pastikan untuk menggunakan opsi _components_ (dengan s):
@@ -292,7 +292,7 @@ src/views/App.js
 </template>
 ```
 
-## Lazy Loading Routes
+# Lazy Loading Routes
 Lazy loading routes pada Vue adalah teknik untuk memuat komponen-komponen pada route secara dinamis hanya ketika dibutuhkan. Teknik ini berguna untuk mengurangi ukuran bundle JavaScript dan mempercepat waktu muat halaman. Vue Router mendukung dynamic imports untuk memuat komponen-komponen secara dinamis ketika route diakses.
 
 ```js
