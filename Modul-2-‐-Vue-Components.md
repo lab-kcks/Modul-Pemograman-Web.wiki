@@ -82,7 +82,7 @@ Setelah sebuah prop data diregister, kita dapat _pass_ datanya sebagai _custom a
 ```	
 
 ## Dynamic Props
-Props juga bisa di-_assign _ secara dinamis dengan `v-bind` atau `:`, yang artinya properti tersebut dapat berubah selama siklus hidup komponen.  Ini berguna ketika Anda ingin mengikat properti komponen dengan data yang dapat berubah seiring waktu, contoh :
+Props juga bisa di-_assign_ secara dinamis dengan `v-bind` atau `:`, yang artinya properti tersebut dapat berubah selama siklus hidup komponen.  Ini berguna ketika Anda ingin mengikat properti komponen dengan data yang dapat berubah seiring waktu, contoh :
 ```html
 <HeaderTitle :title="header.title">
 ```
