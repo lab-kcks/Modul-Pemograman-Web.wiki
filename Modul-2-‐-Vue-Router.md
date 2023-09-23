@@ -1,4 +1,3 @@
-# Vue Router
 # Basic Router
 Vue Router digunakan untuk mengelola rute atau navigasi dalam aplikasi web Vue.js. Pada _basic router_ terdapat dua dasar router yang digunakan yaitu _router link_ dan _router view_.
 
