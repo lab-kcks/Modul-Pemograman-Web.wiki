@@ -221,13 +221,13 @@ Ini adalah metode yang dipanggil secara internal ketika mengklik `<router-link>`
 Contoh : 
 `router.push('/users/eduardo')`
 
-### Replace
+## Replace
 Metode ini seperti `router.push`, yang berbeda adalah metode ini menavigasi tanpa melakukan _push_ ke entri baru. Seperti nama `replace`, mengganti entri saat ini`router.replace(...)`.
 
 Contoh :
 `@click="$router.replace('/')`
 
-### Traverse history
+## Traverse history
 Metode ini menggunakan _single integer_ sebagai parameter yang mengindikasikan seberapa banyak _steps_ untuk ke halaman selanjutnya atau kembali ke halaman sebelumnya.
 
 Contoh : 
