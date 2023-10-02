@@ -1,5 +1,5 @@
 # introduction Nuxt
-# Apa Itu [Nuxt JS](https://nuxt.com/)?
+## Apa Itu [Nuxt JS](https://nuxt.com/)?
 
 ![](https://i.postimg.cc/hvn2k9y9/1-Gz-DBs0l-KGg35-RRK50d-TNt-Q.webp)
 
@@ -9,7 +9,7 @@ Fitur yang ada pada nuxt dapat mempermudah anda untuk membuat web statis dengan 
 
 Selain itu, framework ini dilengkapi dengan berbagai macam alat pengembangan seperti vue-loader, babel-loader, dan kode minify. 
 
-# Cara Kerja [Nuxt JS](https://nuxt.com/)
+## Cara Kerja [Nuxt JS](https://nuxt.com/)
 Nuxt akan bekerja seperti server-side framework ketika user mengunjungi suatu aplikasi atau web. Server akan me-render setiap request user ketika sisi rendering diaktifkan. Sementara itu, konten laman akan di render dengan JavaScript ketika rendering pada sisi klien diaktifkan. 
 
 Berikut cara kerja [Nuxt JS](https://nuxt.com/) ketika user mengunjungi aplikasi nuxt atau menavigasikan halamannya melewati <nuxt-link>
@@ -54,7 +54,7 @@ Melalui berkas ‘nuxt.config.js’, anda bisa menemui berbagai opsi konfigurasi
 
 Proyek [Nuxt JS](https://nuxt.com/) dapat diupgrade menjadi berkas statis yang dioptimasi dengan memakai perintah ‘nuxt build’ dan menjalankan server dengan perintah ,nuxt start’.
 
-# Kelebihan [Nuxt JS](https://nuxt.com/)
+## Kelebihan [Nuxt JS](https://nuxt.com/)
 Berikut ini kami uraikan beberapa kelebihan dari [nuxt js](https://nuxt.com/): 
 
 **1. Mempermudah Proses Pengembangan Aplikasi**
