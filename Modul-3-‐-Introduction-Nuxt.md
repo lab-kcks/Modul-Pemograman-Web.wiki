@@ -1,5 +1,5 @@
 # introduction Nuxt
-## Apa Itu [Nuxt JS](https://nuxt.com/)?
+# Apa Itu [Nuxt JS](https://nuxt.com/)?
 
 ![](https://i.postimg.cc/hvn2k9y9/1-Gz-DBs0l-KGg35-RRK50d-TNt-Q.webp)
 
