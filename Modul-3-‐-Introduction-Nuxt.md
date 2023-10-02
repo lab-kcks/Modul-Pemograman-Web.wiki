@@ -9,7 +9,7 @@ Fitur yang ada pada nuxt dapat mempermudah anda untuk membuat web statis dengan 
 
 Selain itu, framework ini dilengkapi dengan berbagai macam alat pengembangan seperti vue-loader, babel-loader, dan kode minify. 
 
-## Cara Kerja [Nuxt JS](https://nuxt.com/)
+# Cara Kerja [Nuxt JS](https://nuxt.com/)
 Nuxt akan bekerja seperti server-side framework ketika user mengunjungi suatu aplikasi atau web. Server akan me-render setiap request user ketika sisi rendering diaktifkan. Sementara itu, konten laman akan di render dengan JavaScript ketika rendering pada sisi klien diaktifkan. 
 
 Berikut cara kerja [Nuxt JS](https://nuxt.com/) ketika user mengunjungi aplikasi nuxt atau menavigasikan halamannya melewati <nuxt-link>
