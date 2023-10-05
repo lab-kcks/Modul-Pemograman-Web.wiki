@@ -12,3 +12,4 @@ Modul 2 - Vue Essentials
 Modul 3 - Nuxt.JS
 * [Introduction Nuxt.JS](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-3-%E2%80%90-Introduction-Nuxt)
 * [Installation and Configuration](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-3-%E2%80%90-Installation-and-Configuration)
+* [Static Site Generation (SSG) vs Server Side Rendering (SSR)](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-3-%E2%80%90-Static-Site-Generation-(SSG)-vs-Server-Side-Rendering-(SSR))
