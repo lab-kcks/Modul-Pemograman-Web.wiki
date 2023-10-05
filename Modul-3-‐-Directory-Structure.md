@@ -67,7 +67,7 @@ Dimana file tersebut dipanggil di dalam file index.vue dalam folder pages (akan 
 
 **index.vue**
 
-```
+```vue
 <template>
     <!-- Previous Button -->
     <ButtonComponent
