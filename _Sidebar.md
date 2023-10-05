@@ -11,3 +11,4 @@ Modul 2 - Vue Essentials
 
 Modul 3 - Nuxt.JS
 * [Introduction Nuxt.JS](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-3-%E2%80%90-Introduction-Nuxt)
+* [Installation and Configuration](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-3-%E2%80%90-Installation-and-Configuration)
