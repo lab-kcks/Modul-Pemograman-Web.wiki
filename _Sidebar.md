@@ -15,3 +15,4 @@ Modul 3 - Nuxt.JS
 * [Static Site Generation (SSG) vs Server Side Rendering (SSR)](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-3-%E2%80%90-Static-Site-Generation-(SSG)-vs-Server-Side-Rendering-(SSR))
 * [Directory Structure](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-3-%E2%80%90-Directory-Structure)
 * [Directory-based Pages, Layout and Component](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Directory-Based-Pages,-Layout-and-Component)
+* [Data Fetching](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-3-%E2%80%90-Data-Fetching)
