@@ -6,7 +6,7 @@ Dalam proses *data fetching*, nuxt js telah memberikan *library* bawaan, yaitu *
 
 useFetch merupakan cara paling mudah untuk melakukan data fetching. Selain itu juga, useFetch merupakan *composable* gabungan antara useAsyncData dan $fetch.
 
-```vue
+```javascript
 const { data, pending, error, refresh } = await useFetch('/api/auth/login', {
   onRequest({ request, options }) {
     // Set the request headers
@@ -34,7 +34,7 @@ Penggunaan useAsyncData merupakan gabungan antara *logic async* serta me-return 
 
 Ada beberapa kasus dimana penggunaan useFetch tidak tepat / kurang cocok digunakan, misalnya ketika sebuah CMS atau pihak ketiga menyediakan lapisan kueri mereka sendiri. Dalam hal ini penggunaan useAsyncData akan lebih baik digunakan daripada useFetch.
 
-```vue
+```javascript
 // benar
 const { data, error } = useAsyncData(async () => {
     try {
@@ -74,7 +74,7 @@ return {
 
 Selain itu juga, penggunaan useAsyncData adalah cara terbaik untuk menggabungkan dan menunggu beberapa useFetch selesai, lalu mengambil hasilnya masing-masing.
 
-```vue
+```javascript
 const { data: discounts, pending } = await useAsyncData('cart-discount', async () => {
   const [coupons, offers] = await Promise.all([$fetch('/cart/coupons'), $fetch('/cart/offers')])
 
@@ -98,7 +98,7 @@ Nuxt js telah menyertakan *library* bawaan, yaitu [ofetch](https://github.com/un
     4. Interceptors
 
 
-```vue
+```javascript
 const users = await $fetch('/api/users').catch((error) => error.data)'
 ```
 
