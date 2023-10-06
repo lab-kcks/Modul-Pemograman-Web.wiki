@@ -2,6 +2,8 @@
 
 ## useError
 
+Composable useError mengembalikan error Nuxt global yang sedang ditangani dan tersedia di klien dan server.
+
 ```javascript
 const error = useError();
 ```
@@ -9,6 +11,8 @@ const error = useError();
 Penggunaan createError lebih lengkap dapat dilihat pada [link berikut](https://nuxt.com/docs/api/composables/use-error).
 
 ## createError
+
+createError dimanfaatkan untuk membuat error dengan metadata tambahan.
 
 ```vue
 <script setup lang="ts">
@@ -25,6 +29,8 @@ Penggunaan createError lebih lengkap dapat dilihat pada [link berikut](https://n
 
 ## showError
 
+showError dapat dipanggil pada sisi client maupun server dimana dapat dihapus dengan menggunakan clearError.
+
 ```javascript
 showError("😱 Oh no, an error has been thrown.")
 showError({ statusCode: 404, statusMessage: "Page Not Found" })
@@ -33,6 +39,8 @@ showError({ statusCode: 404, statusMessage: "Page Not Found" })
 Penggunaan createError lebih lengkap dapat dilihat pada [link berikut](https://nuxt.com/docs/api/utils/show-error).
 
 ## clearError
+
+clearError digunakan untuk menghapus error pada Nuxt.
 
 ```javascript
 // Without redirect
