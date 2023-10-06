@@ -2,7 +2,7 @@
 
 ## useError
 
-```vue
+```javascript
 const error = useError();
 ```
 
@@ -25,7 +25,7 @@ Penggunaan createError lebih lengkap dapat dilihat pada [link berikut](https://n
 
 ## showError
 
-```vue
+```javascript
 showError("😱 Oh no, an error has been thrown.")
 showError({ statusCode: 404, statusMessage: "Page Not Found" })
 ```
@@ -34,7 +34,7 @@ Penggunaan createError lebih lengkap dapat dilihat pada [link berikut](https://n
 
 ## clearError
 
-```vue
+```javascript
 // Without redirect
 clearError()
 
