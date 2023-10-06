@@ -72,6 +72,8 @@ Nuxt juga menyediakan komponen **<NuxtErrorBoundary />** untuk menangani error p
 </template>
 ```
 
+Contoh penggunaan error handling lainnya dapat dilihat pada [link berikut](https://nuxt.com/docs/examples/advanced/error-handling).
+
 ## Other
 
 Penjelasan tentang error handling lebih lengkap dapat diakses pada [link berikut](https://nuxt.com/docs/getting-started/error-handling).
