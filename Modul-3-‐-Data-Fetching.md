@@ -103,3 +103,7 @@ const users = await $fetch('/api/users').catch((error) => error.data)'
 ```
 
 Penggunaan $fetch dapat dibaca lebih lengkap pada [link berikut](https://nuxt.com/docs/api/utils/dollarfetch).
+
+## Other
+
+Contoh penggunaan *data fetching* lainnya dapat diakses pada [link berikut](https://nuxt.com/docs/examples/advanced/use-custom-fetch-composable).
