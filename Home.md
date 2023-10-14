@@ -11,10 +11,9 @@ Modul ini bertujuan sebagai penunjang kegiatan sesi lab dan praktikum yang disus
 	* Vue Router
 	* State Management
 * Modul 3 - Payload CMS
-
-        * REST API
-        * Introduction Payload CMS
-        * Collection adn Field
-        * Hooks and Local Api
-        * Api Consume
+    * REST API
+    * Introduction Payload CMS
+    * Collection adn Field
+    * Hooks and Local Api
+    * Api Consume
 
