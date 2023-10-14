@@ -206,7 +206,7 @@ const Blog = {
       required: true,
     },
     {
-      name: 'dateOnly',
+      name: 'date',
       type: 'date',
       admin: {
         date: {
@@ -216,7 +216,7 @@ const Blog = {
       },
     },
     {
-      name: 'purchase',
+      name: 'author',
       type: 'relationship',
       relationTo: ['author'],
       filterOptions: ({ relationTo, siblingData }) => {

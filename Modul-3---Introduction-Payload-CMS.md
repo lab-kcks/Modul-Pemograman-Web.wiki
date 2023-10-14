@@ -16,7 +16,16 @@ npx create-payload-app
 ```
 
 ```bash
+  Welcome to Payload. Let's create a project!
 
+✔ Project name? … project-name
+✔ Choose project template › blank
+✔ Select a database › MongoDB
+✔ Enter MongoDB connection string … mongodb://127.0.0.1/project-name
+
+  Creating project in /home/reynoldputra/linuxcode/website/pemweb/project-name
+
+⠴ Installing dependencies...
 ```
 
 ## Folder Structure

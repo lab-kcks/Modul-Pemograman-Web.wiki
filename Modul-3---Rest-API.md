@@ -16,7 +16,7 @@ Monolith hanya satu service yang menghandle semua program mulai dari database, b
 
 ## REST
 
-## Client service model
+## Clien-Server model
 ![image](https://global-uploads.webflow.com/6100d0111a4ed76bc1b9fd54/63540b9e33e6581b570eaa9e_client%20server%202.png)
 
 
