@@ -46,6 +46,7 @@ export default buildConfig({
 ```
 
 - Collection baru akan pada website payload
+![payload new collections](https://github.com/lab-kcks/Modul-Pemograman-Web/assets/87769109/641ec123-e15f-494a-af6b-7b1c64c9b093)
 
 
 
