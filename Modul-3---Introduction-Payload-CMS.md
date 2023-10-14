@@ -125,3 +125,5 @@ payload_1  | webpack compiled successfully
 
 
 Pada saat pertama kali payload dibuka, maka akan ada form register account untuk admin. Isi dan catat credential admin.
+![ss payload awal](https://github.com/lab-kcks/Modul-Pemograman-Web/assets/87769109/3c903e4e-b998-49f6-90ed-dbbd3b09cbc5)
+
