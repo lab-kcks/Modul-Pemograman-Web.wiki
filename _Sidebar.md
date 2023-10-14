@@ -10,7 +10,6 @@ Modul 2 - Vue Essentials
 * [Referensi](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Referensi)
 
 Modul 3 - Payload CMS
-
 * [REST API](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-3---Rest-API)
 * [Introduction Payload CMS](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-3---Collection-and-Fields)
 * [Collection and Field](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-3---Collection-and-Fields)

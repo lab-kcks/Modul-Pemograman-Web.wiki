@@ -31,3 +31,25 @@ export default buildConfig({
 ## Contoh api consume 
 
 Api consume bisa dilakukan melalui service lain misalnya pada vuejs atau nuxtjs
+
+- GET
+
+```javascript
+const baseUrl = "http://localhost:3000/api"
+const result = await axios.get(baseUrl + "/blog")
+console.log(result.data)
+
+```
+
+- POST
+```javascript
+const baseUrl = "http://localhost:3000/api"
+const newPost = {
+  title: "testtitle",
+  writer: "652a1329f724465b58dd88c0",
+  content: "content ttesting"
+}
+const result = await axios.post(baseUrl + "/blog", newPost)
+console.log(result.data)
+```
+
