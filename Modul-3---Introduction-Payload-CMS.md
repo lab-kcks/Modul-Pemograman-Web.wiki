@@ -42,8 +42,8 @@ Payload CMS dibuat menggunakan typescript sehingga ketika init project maka akan
 ├── src
 │   ├── collections
 │   │   └── Users.js # Collection untuk user admin
-│   ├── payload.config.js # Konfigurasi dari payload CMS
-│   └── server.js # Express server
+│   ├── payload.config.ts # Konfigurasi dari payload CMS
+│   └── server.ts # Express server
 ├── tsconfig.json
 └── yarn.lock
 
@@ -52,6 +52,8 @@ Payload CMS dibuat menggunakan typescript sehingga ketika init project maka akan
 ## Configuration
 
 ```javascript
+// src/payload.config.ts
+
 import path from 'path'
 
 import { mongooseAdapter } from '@payloadcms/db-mongodb'
@@ -80,8 +82,6 @@ export default buildConfig({
 
 
 ## Menjalankan aplikasi
-
-Jalankan command dibawah pada shell
 
 ### Tanpa menggunakan docker
 - Nyalakan mongodb server
