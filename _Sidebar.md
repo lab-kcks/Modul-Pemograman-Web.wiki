@@ -11,6 +11,12 @@ Modul 2 - Vue Essentials
 
 Modul 3 - Payload CMS
 
+* [REST API](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-3---Rest-API)
+* [Introduction Payload CMS](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-3---Collection-and-Fields)
+* [Collection and Field](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-3---Collection-and-Fields)
+* [Hook and Local Api](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-3---Hook-and-Local-Api)
+* [Api Consume](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-3---Api-Consume)
+
 Modul 4 - Nuxt.JS
 * [Introduction Nuxt.JS](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-4-%E2%80%90-Introduction-Nuxt)
 * [Installation and Configuration](https://github.com/lab-kcks/Modul-Pemograman-Web/wiki/Modul-4-%E2%80%90-Installation-and-Configuration)
