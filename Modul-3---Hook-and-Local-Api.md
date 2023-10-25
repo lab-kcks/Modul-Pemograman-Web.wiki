@@ -59,3 +59,27 @@ const afterChangeHook = async ({ req: { payload } }) => {
   })
 }
 ```
+
+
+# Hooks and Local API example
+```javascript
+//src/collections/blog.js
+...
+  hooks: {
+    afterOperation: [
+      async (args) => {
+        if (args.operation == "findByID") {
+          // crate click artivity
+          payload.create({
+            collection: "activity",
+            data: {
+              blog: args.result.id,
+              timestamp: new Date(),
+            },
+          });
+        }
+      },
+    ],
+  },
+...
+```
